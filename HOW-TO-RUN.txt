@@ -1,0 +1,35 @@
+========================================================
+  KIGA ICE-CREAM POS - QUICK START GUIDE
+========================================================
+
+Works on ANY Windows 10/11 or Mac PC — NO Smart App Control warnings!
+
+FIRST TIME ONLY (2 minutes):
+1. Install free official Node.js 24 LTS from:
+   https://nodejs.org
+   (Keep all default options and click Next -> Finish.)
+
+2. Extract (Unzip) this folder somewhere outside OneDrive,
+   for example:  C:\KigaPOS
+
+3. Run the POS:
+   - On WINDOWS: Double-click  start-kiga-pos.bat
+   - On MAC:     Double-click  start-kiga-pos.command
+     (On Mac first time, run: chmod +x start-kiga-pos.command)
+
+4. Unlock with Default Staff PIN:  1234
+   (Change it anytime inside: Settings -> Staff POS 4-Digit PIN Lock)
+
+INCLUDED:
+- Prebuilt UI with enhanced Kiga logo & Dark Mode toggle
+- 19 Menu Categories (including merged ALL ICE CREAM) & 111 items
+- OPEN ITEM section for custom item names & prices
+- Local SQLite database (auto-created at .\data\kiga_pos.db)
+- Automatic 40-day expiry cleanup + VACUUM
+- Direct silent Retsol RTP-82UE 80mm thermal printing (USB / LAN 9100)
+- Table 1-7 QR ordering (configure permanent URL inside QR Codes tab)
+
+Need the standalone Windows .exe installer?
+Copy dist\Kiga-POS-Setup.exe (requires turning Smart App Control Off
+on Windows 11, or signing with a Code Signing Certificate).
+========================================================
